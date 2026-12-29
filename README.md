@@ -18,7 +18,7 @@
 
 Frontend del proyecto **Enlace Femenino** construido con Next.js 16 y React 19 bajo **Arquitectura Hexagonal (Ports & Adapters)** para separar la lógica de negocio de la interfaz y la infraestructura.
 
-> Para la estrategia de ramas, commits y estándares de código del equipo, revisa [`lineamientos-equipo.md`](./lineamientos-equipo.md).
+> Para la estrategia de ramas, commits y estándares de código del equipo, revisa [`docs/lineamientos-equipo.md`](./docs/lineamientos-equipo.md).
 
 ---
 
