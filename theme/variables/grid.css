@@ -1,0 +1,21 @@
+:root {
+  --max-width-grid: 312px;
+  --grid-gap: 16px;
+  --grid-coluns: grid-template-columns: repeat(4, 1fr);
+}
+
+@media screen and (min-width: 1280px) {
+  :root {
+    --max-width-grid: 1112px;
+    --grid-gap: 12px;
+    --grid-coluns: grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  :root {
+    --max-width-grid: 1296px;
+    --grid-gap: 12px;
+    --grid-coluns: grid-template-columns: repeat(12, 1fr);
+  }
+}

@@ -1,0 +1,8 @@
+module.exports = {
+  semi: true,
+  tabWidth: 2,
+  bracketSpacing: false,
+  singleQuote: true,
+  trailingComma: "es5",
+  arrowParens: "avoid"
+};

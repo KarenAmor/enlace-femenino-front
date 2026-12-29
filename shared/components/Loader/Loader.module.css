@@ -1,0 +1,76 @@
+.wrapper {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.wrapper-default {
+  opacity: 0.8;
+  background-color: var(--gray-700);
+}
+
+.wrapper-with-logo {
+  background-color: var(--gray-0);
+}
+
+.loader {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.inner-default {
+  background-color: var(--primary-500);
+  width: 120px;
+  height: 120px;
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 50%;
+  z-index: 200;
+}
+
+.spinner {
+  animation-name: rotation;
+  animation-duration: 0.7s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.with-logo {
+  background-color: var(--gray-0);
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  padding: 8px;
+}
+
+@media screen and (min-width: 1280px) {
+  .inner-default {
+    width: 160px;
+    height: 160px;
+  }
+
+  .with-logo {
+    width: 200px;
+    height: 200px;
+    padding: 8px;
+  }
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(359deg);
+  }
+}

@@ -1,0 +1,42 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-enlace-femenino);
+  color: var(--black-enlace-femenino);
+}
+
+p,
+li,
+a,
+span,
+label,
+input,
+button,
+select,
+textarea {
+  font-family: var(--font-open-sans);
+  color: var(--black-enlace-femenino);
+}
+
+@media (prefers-color-scheme: dark) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  li,
+  a,
+  span,
+  label,
+  input,
+  button,
+  select,
+  textarea {
+    color: var(--gray-0);
+  }
+}

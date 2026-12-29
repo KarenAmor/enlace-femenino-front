@@ -1,0 +1,9 @@
+.badge-base {
+  width: fit-content;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.badge-primary {
+  background-color: var(--tertiary-300);
+}
