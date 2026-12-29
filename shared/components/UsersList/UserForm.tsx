@@ -20,12 +20,12 @@ export function UserForm({ onUserCreated }: UserFormProps) {
     setError(null);
 
     try {
-      const UserClientService = new UserClientService();
-      const newUser = await UserClientService.createUser({ name, email });
-      
+      const userClientService = new UserClientService();
+      const newUser = await userClientService.createUser({ name, email });
+
       setName('');
       setEmail('');
-      
+
       if (onUserCreated) {
         onUserCreated(newUser);
       }
@@ -39,7 +39,7 @@ export function UserForm({ onUserCreated }: UserFormProps) {
   return (
     <form onSubmit={handleSubmit} style={{ marginBottom: '2rem' }}>
       <h2>Create New User</h2>
-      
+
       {error && (
         <div style={{ color: 'red', marginBottom: '1rem' }}>
           {error}
@@ -72,8 +72,8 @@ export function UserForm({ onUserCreated }: UserFormProps) {
         />
       </div>
 
-      <button 
-        type="submit" 
+      <button
+        type="submit"
         disabled={loading}
         style={{ padding: '0.5rem 1rem', cursor: loading ? 'not-allowed' : 'pointer' }}
       >
