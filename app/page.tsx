@@ -41,7 +41,7 @@ export default async function Home() {
         />
       </div>
       <TextComponent type="h1">
-        Welcome to Enlace Femenino Boilerplate
+        Welcome to Enlace Femenino
       </TextComponent>
       <br />
 
