@@ -28,3 +28,88 @@ Las dependencias apuntan hacia el núcleo (`core/domain/`):
 
 ```text
 Usuario → app/ (Página) → Adapter IN (Controller/Service) → Use Case → Adapter OUT (Repository/HTTP) → API
+```
+
+---
+
+## 🗂️ Estructura del Proyecto
+
+```text
+enlace-femenino-front/
+├── docs/
+│   └── lineamientos-equipo.md    # Estrategia de ramas, commits y estándares de código
+├── src/
+│   ├── app/                      # Rutas y páginas (Next.js App Router)
+│   ├── core/
+│   │   ├── domain/               # Entidades, puertos (interfaces) y casos de uso
+│   │   └── infrastructure/       # Adaptadores (HTTP, repositorios, store)
+│   ├── components/               # Componentes de UI reutilizables
+│   └── store/                    # Estado global (Redux Toolkit)
+├── .env.local                    # Variables de entorno locales (no subir a GitHub)
+├── .gitignore
+├── package.json
+└── tsconfig.json
+```
+
+---
+
+## 📦 Requisitos Previos
+
+- **Node.js**: >= 20.x
+- **npm**: >= 10.x
+- Backend **Enlace Femenino (NestJS)** corriendo en local o desplegado
+
+---
+
+## ⚙️ Configuración Inicial
+
+### 1. Clonar e instalar dependencias
+
+```bash
+git clone <repository-url>
+cd enlace-femenino-front
+npm install
+```
+
+### 2. Configurar Variables de Entorno
+
+Crea un archivo `.env.local` en la raíz del proyecto:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:3000
+```
+
+---
+
+## 🚀 Cómo Ejecutar en Local
+
+```bash
+# Modo desarrollo
+npm run dev
+```
+
+Abre `http://localhost:3000` (o el puerto que indique tu consola, si el backend ya ocupa el 3000).
+
+---
+
+## 📜 Comandos Disponibles
+
+```bash
+# Desarrollo
+npm run dev
+
+# Build de producción
+npm run build
+
+# Iniciar versión compilada
+npm run start
+
+# Linting
+npm run lint
+```
+
+---
+
+## 📄 Licencia y Equipo
+
+**UNLICENSED** — Proyecto **Enlace Femenino**.
