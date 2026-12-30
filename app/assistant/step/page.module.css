@@ -1,0 +1,338 @@
+.wrapper {
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 24px 16px;
+  background-color: #f3f1ea;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+:global(main).wrapper {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 24px 16px !important;
+  background-color: #f3f1ea !important;
+  overflow: visible !important;
+}
+
+.phoneBezel {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 0;
+  border-radius: 28px;
+  background: transparent;
+  box-shadow: 0 12px 32px rgba(31, 36, 33, 0.08);
+  box-sizing: border-box;
+}
+
+.phoneScreen {
+  width: 100%;
+  background-color: #fbfaf5;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #1f2421;
+  box-sizing: border-box;
+}
+
+/* Misma estética limpia de /assistant (sin barra de iPhone) */
+.statusBar {
+  display: none;
+}
+
+.dynamicIsland {
+  display: none;
+}
+
+.statusIcons {
+  display: none;
+}
+
+.batteryIcon {
+  display: none;
+}
+
+.batteryFill {
+  display: none;
+}
+
+.topSection {
+  padding: 18px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.progressHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.progressTopRow {
+  display: grid;
+  grid-template-columns: 36px 1fr 36px;
+  align-items: center;
+}
+
+.closeBtn {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  font-size: 1.25rem;
+  color: #262b28;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.closeBtn:hover {
+  background-color: #efece3;
+}
+
+.stepCounter {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #232825;
+}
+
+.progressBars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 0 24px;
+}
+
+.segment {
+  height: 6px;
+  border-radius: 999px;
+  background-color: #e4e1d8;
+}
+
+.segmentDone {
+  background-color: #36996b;
+}
+
+.saveRow {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.savePill {
+  background-color: #f3f0e6;
+  border: 1px solid #e3dfd2;
+  color: #464d48;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.saveDot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #8c8273;
+  color: #ffffff;
+  font-size: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.22fr 0.78fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.speechBubble {
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid #eceae2;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.speechBubble::after {
+  content: '';
+  position: absolute;
+  right: -9px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 8px 0 8px 9px;
+  border-style: solid;
+  border-color: transparent transparent transparent #ffffff;
+}
+
+.questionText {
+  margin: 0 0 10px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1f2421;
+}
+
+.audioButton {
+  background-color: #36996b;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.audioButton:hover {
+  background-color: #2b7f58;
+}
+
+.audioIcon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.avatarImage {
+  width: 100%;
+  max-width: 132px;
+  height: auto;
+  object-fit: contain;
+  justify-self: center;
+}
+
+.optionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.optionCard {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1.5px solid #e3dfd4;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #1f2421;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.optionCorrect {
+  background-color: #e4f3eb;
+  border: 2px solid #36996b;
+  color: #1a2821;
+}
+
+.optionWrong {
+  background-color: #fdf0ef;
+  border: 2px solid #d45b52;
+  color: #3d1d1b;
+}
+
+.checkMark {
+  color: #2f9366;
+  font-size: 1.2rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.feedbackPanel {
+  background-color: #dceee5;
+  border-top: 1px solid #c6e0d3;
+  padding: 16px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.feedbackPanelError {
+  background-color: #fbeae8;
+  border-top: 1px solid #ecc7c3;
+}
+
+.feedbackHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.feedbackTitle {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1c241f;
+}
+
+.pointsBadge {
+  background-color: #c5e3d4;
+  color: #1b6944;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+.feedbackText {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.38;
+  color: #26312b;
+}
+
+.continueButton {
+  width: 100%;
+  background-color: #36996b;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 13px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.continueButton:hover {
+  background-color: #2b7f58;
+}
+
+.footerNote {
+  margin: 0;
+  text-align: center;
+  font-size: 0.76rem;
+  color: #4f5953;
+}

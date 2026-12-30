@@ -1,0 +1,407 @@
+.wrapper {
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 20px 16px;
+  background-color: #f3f1ea;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #fbfaf5;
+  border-radius: 28px;
+  box-shadow: 0 12px 32px rgba(31, 36, 33, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #1f2421;
+  box-sizing: border-box;
+}
+
+.offlineBanner {
+  background-color: #f8e5b4;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.offlinePill {
+  margin: 0 auto;
+  border: 1px solid #86b69b;
+  background-color: #eef7f1;
+  color: #1d5d3f;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.downloadIcon {
+  font-size: 0.85rem;
+  color: #7c652c;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px 12px;
+}
+
+.brandBlock {
+  min-width: 0;
+}
+
+.brandTitle {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1b201d;
+}
+
+.brandSub {
+  margin: 2px 0 0;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #2f3833;
+}
+
+.brandOrg {
+  margin: 2px 0 0;
+  font-size: 0.68rem;
+  color: #6d7570;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  border: 1px solid #e6e2d6;
+  border-radius: 12px;
+  padding: 6px 10px;
+  flex-shrink: 0;
+}
+
+.profileAvatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileText {
+  font-size: 0.8rem;
+  color: #36403a;
+}
+
+.statsGrid {
+  padding: 0 14px 12px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.statCard {
+  background-color: #ffffff;
+  border: 1px solid #e6e2d6;
+  border-radius: 14px;
+  padding: 12px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 3px;
+}
+
+.statEmoji {
+  font-size: 1.45rem;
+}
+
+.statValue {
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+
+.valueOrange {
+  color: #b65322;
+}
+
+.valueGold {
+  color: #b7851c;
+}
+
+.valueDark {
+  color: #1c221e;
+}
+
+.statLabel {
+  font-size: 0.68rem;
+  color: #525c56;
+}
+
+.progressCard {
+  margin: 0 14px 16px;
+  padding: 13px 14px;
+  background-color: #ffffff;
+  border: 1px solid #e6e2d6;
+  border-radius: 16px;
+}
+
+.progressTitle {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #1c221e;
+}
+
+.progressTrack {
+  width: 100%;
+  height: 14px;
+  background-color: #e4e7e5;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 7px;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #1f7d52 0%, #3aa374 100%);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.progressSub {
+  margin: 0;
+  font-size: 0.76rem;
+  color: #4f5953;
+}
+
+.achievementsSection {
+  padding: 0 14px 12px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1b201d;
+}
+
+.sectionSub {
+  margin: 2px 0 10px;
+  font-size: 0.76rem;
+  color: #57615b;
+}
+
+.achievementList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.achievementCard {
+  border-radius: 16px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.unlockedCard {
+  background-color: #eef7f1;
+  border: 1.5px solid #489d76;
+}
+
+.lockedCard {
+  background-color: #f4f6f7;
+  border: 1px solid #d9dfe3;
+}
+
+.badgeBoxGreen,
+.badgeBoxMuted {
+  width: 64px;
+  height: 56px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.badgeBoxGreen {
+  background-color: #e1f1e6;
+  border: 1px solid #b5d8c2;
+}
+
+.badgeBoxMuted {
+  background-color: #e8ecef;
+  border: 1px solid #d0d7dc;
+}
+
+.badgeSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.achievementInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.achievementTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.achievementTitle {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #1d231f;
+}
+
+.unlockedPill {
+  background-color: #d7efe1;
+  color: #19613f;
+  font-size: 0.65rem;
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+
+.achievementDesc {
+  margin: 3px 0 0;
+  font-size: 0.72rem;
+  line-height: 1.28;
+  color: #4f5853;
+}
+
+.checkCircle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #2f8f61;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.lockIcon {
+  font-size: 0.95rem;
+  opacity: 0.75;
+  flex-shrink: 0;
+}
+
+.bottomActions {
+  padding: 4px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.downloadCta {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1.5px solid #2b835b;
+  color: #1d6443;
+  border-radius: 14px;
+  padding: 11px 14px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.downloadCta:hover {
+  background-color: #eef7f1;
+}
+
+.downloadSub,
+.legalNote {
+  margin: 0;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #5b635e;
+}
+
+.bottomNav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid #e7e4da;
+  background-color: #ffffff;
+  padding: 8px 6px 10px;
+}
+
+.navBtn {
+  position: relative;
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #4f5953;
+  cursor: pointer;
+  padding-top: 4px;
+}
+
+.navBtn:focus-visible {
+  outline: 2px solid #2f855a;
+  border-radius: 10px;
+}
+
+.navActive {
+  color: #216e49;
+  font-weight: 700;
+}
+
+.navTopBar {
+  position: absolute;
+  top: -8px;
+  left: 16%;
+  right: 16%;
+  height: 3px;
+  border-radius: 999px;
+  background-color: #2f855a;
+}
+
+.navIcon {
+  font-size: 1.05rem;
+}
+
+@media print {
+  .offlineBanner,
+  .bottomNav,
+  .downloadCta {
+    display: none;
+  }
+
+  .wrapper {
+    background-color: #ffffff;
+    padding: 0;
+  }
+
+  .card {
+    box-shadow: none;
+    max-width: 100%;
+  }
+}
