@@ -1,11 +1,12 @@
 import {Metadata} from 'next';
 import {openSansFont, enlaceFemeninoFont} from '@/theme/appFonts';
+import {StoreProviders} from '@/redux/store/provider';
 
 import '@/theme/globals.css';
 
 export const metadata: Metadata = {
-  title: 'My Page Title',
-  description: 'My page description',
+  title: 'Enlace Femenino',
+  description: 'Asistente y gestión financiera para emprendedoras',
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
@@ -15,7 +16,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
         className={`${enlaceFemeninoFont.variable} ${openSansFont.variable}`}
         aria-label="body-document"
       >
-        {children}
+       <StoreProviders>{children}</StoreProviders>
       </body>
     </html>
   );

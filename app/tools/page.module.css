@@ -1,0 +1,390 @@
+.wrapper {
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 20px 16px;
+  background-color: #f3f1ea;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #fbfaf5;
+  border-radius: 28px;
+  box-shadow: 0 12px 32px rgba(31, 36, 33, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #1f2421;
+  box-sizing: border-box;
+}
+
+.offlineBanner {
+  background-color: #f8e5b4;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.offlinePill {
+  margin: 0 auto;
+  border: 1px solid #86b69b;
+  background-color: #eef7f1;
+  color: #1d5d3f;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.downloadIcon {
+  font-size: 0.85rem;
+  color: #7c652c;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px 10px;
+}
+
+.brandBlock {
+  min-width: 0;
+}
+
+.brandTitle {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1b201d;
+}
+
+.brandSub {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #2f3833;
+}
+
+.brandOrg {
+  margin: 2px 0 0;
+  font-size: 0.68rem;
+  color: #6d7570;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  border: 1px solid #e6e2d6;
+  border-radius: 12px;
+  padding: 6px 10px;
+  flex-shrink: 0;
+}
+
+.profileAvatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileName {
+  display: block;
+  font-size: 0.84rem;
+  color: #1f2421;
+}
+
+.profileStats {
+  margin: 1px 0 0;
+  font-size: 0.69rem;
+  color: #4f5953;
+}
+
+.infoStrip {
+  margin: 0 14px 12px;
+  padding: 9px 12px;
+  background-color: #fbf3dc;
+  border: 1px solid #ecd89d;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #4b3d1a;
+}
+
+.grid {
+  padding: 0 14px 12px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.toolCard {
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 10px;
+  border: 1.5px solid #e4e0d5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.toolCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.toolGreen {
+  border-color: #489d76;
+}
+
+.toolGold {
+  border-color: #dfb44f;
+}
+
+.toolPurple {
+  border-color: #9e75be;
+}
+
+.toolBlue {
+  border-color: #6b91b8;
+}
+
+.toolVisualGreen,
+.toolVisualGold,
+.toolVisualPurple,
+.toolVisualBlue {
+  width: 100%;
+  height: 104px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.toolVisualGreen {
+  background-color: #369369;
+}
+
+.toolVisualGold {
+  background-color: #d6a43b;
+}
+
+.toolVisualPurple {
+  background-color: #8f63b3;
+}
+
+.toolVisualBlue {
+  background-color: #5b82a8;
+}
+
+.toolSvg {
+  width: 88%;
+  height: 88%;
+  display: block;
+}
+
+.toolTitle {
+  margin: 0 0 4px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #1c221e;
+}
+
+.toolDesc {
+  margin: 0 0 8px;
+  font-size: 0.72rem;
+  line-height: 1.28;
+  color: #4f5853;
+}
+
+.toolTag {
+  margin-top: auto;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.tagGreen {
+  background-color: #e6f4ed;
+  color: #216e49;
+}
+
+.tagGold {
+  background-color: #fbf2d6;
+  color: #8e6712;
+}
+
+.tagPurple {
+  background-color: #f1e8f8;
+  color: #673c8a;
+}
+
+.tagBlue {
+  background-color: #e6eff8;
+  color: #325a82;
+}
+
+.drawer {
+  margin: 0 14px 12px;
+  background-color: #ffffff;
+  border: 1.5px solid #d9d4c7;
+  border-radius: 16px;
+  padding: 12px;
+}
+
+.drawerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.drawerTitle {
+  font-size: 0.9rem;
+  color: #1d231f;
+}
+
+.closeBtn {
+  border: 1px solid #d6d1c4;
+  background-color: #f7f5ef;
+  border-radius: 8px;
+  padding: 3px 9px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.drawerBody {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #333c37;
+}
+
+.fieldInput {
+  border: 1px solid #cfc9ba;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+.resultLine {
+  margin: 4px 0 0;
+  font-size: 0.84rem;
+  color: #1f6b47;
+}
+
+.checkRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #242b27;
+}
+
+.directoryItem {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #2d3631;
+}
+
+.bottomActions {
+  padding: 0 14px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.advisorCta {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1.5px solid #d7d3c6;
+  border-radius: 14px;
+  padding: 11px 14px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #1f2421;
+  cursor: pointer;
+}
+
+.advisorCta:hover {
+  background-color: #f3f1ea;
+}
+
+.privacyNote,
+.legalNote {
+  margin: 0;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #5b635e;
+}
+
+.bottomNav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid #e7e4da;
+  background-color: #ffffff;
+  padding: 8px 6px 10px;
+}
+
+.navBtn {
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #4f5953;
+  cursor: pointer;
+}
+
+.navBtn:focus-visible {
+  outline: 2px solid #2f855a;
+  border-radius: 10px;
+}
+
+.navActive {
+  color: #216e49;
+}
+
+.navIcon {
+  font-size: 1.05rem;
+}
+
+.navPillActive {
+  background-color: #2f855a;
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.95rem;
+}

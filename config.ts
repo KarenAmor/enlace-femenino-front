@@ -37,7 +37,7 @@ const getSanitzedConfig = (config: ENV): Config => {
       throw new Error(`Missing key ${key} in config.env`);
     }
   }
-  return config as Config;
+  return config as unknown as Config;
 };
 
 const config = getConfig();

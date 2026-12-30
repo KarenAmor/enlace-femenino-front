@@ -1,0 +1,367 @@
+.wrapper {
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 20px 16px;
+  background-color: #f3f1ea;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #fbfaf5;
+  border-radius: 28px;
+  box-shadow: 0 12px 32px rgba(31, 36, 33, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #1f2421;
+  box-sizing: border-box;
+}
+
+.statusBanner {
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bannerOffline {
+  background-color: #fde9b8;
+}
+
+.bannerOnline {
+  background-color: #d9efe4;
+}
+
+.bannerPill {
+  margin: 0 auto;
+  border: none;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.85);
+  color: #3c341f;
+  cursor: pointer;
+}
+
+.cloudBadge {
+  font-size: 0.92rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid #ebe8de;
+}
+
+.brandBlock {
+  min-width: 0;
+}
+
+.brandTitle {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1b201d;
+}
+
+.brandSub {
+  margin: 2px 0 0;
+  font-size: 0.78rem;
+  color: #37413b;
+}
+
+.brandOrg {
+  margin: 2px 0 0;
+  font-size: 0.68rem;
+  color: #6d7570;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  border: 1px solid #e6e2d6;
+  border-radius: 12px;
+  padding: 6px 10px;
+  flex-shrink: 0;
+}
+
+.profileAvatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileName {
+  display: block;
+  font-size: 0.84rem;
+  color: #1f2421;
+}
+
+.profileStats {
+  margin: 1px 0 0;
+  font-size: 0.69rem;
+  color: #4f5953;
+}
+
+.chipsRow {
+  display: flex;
+  gap: 8px;
+  padding: 10px 14px;
+  overflow-x: auto;
+  border-bottom: 1px solid #ece9df;
+  scrollbar-width: none; /* Oculta scrollbar en Firefox */
+  -ms-overflow-style: none; /* Oculta scrollbar en IE / Edge */
+}
+
+.chipsRow::-webkit-scrollbar {
+  display: none; /* Oculta scrollbar en Chrome / Edge / Safari */
+}
+
+.chip {
+  white-space: nowrap;
+  background-color: #ffffff;
+  border: 1px solid #ddd9ce;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #29312c;
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: #36996b;
+  background-color: #edf6f1;
+}
+
+.chatList {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.elenaRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.elenaColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.senderLabel {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #3b443f;
+}
+
+.elenaBubble {
+  background-color: #ffffff;
+  border: 1px solid #ebe8de;
+  border-radius: 16px;
+  padding: 12px 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.bubbleText {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  line-height: 1.36;
+  color: #1f2421;
+}
+
+.listenBtn {
+  background-color: #f4f7f5;
+  border: 1px solid #dce5df;
+  color: #1f6b47;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.disclaimerBox {
+  margin-top: 10px;
+  background-color: #fdf6e3;
+  border: 1.5px solid #e6c465;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.disclaimerTitle {
+  font-size: 0.84rem;
+  color: #6b4f10;
+}
+
+.disclaimerText {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.36;
+  color: #3d331d;
+}
+
+.advisorBtn {
+  width: 100%;
+  background-color: #cfa646;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  padding: 9px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.advisorBtn:hover {
+  background-color: #b89036;
+}
+
+.userRow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.userBubble {
+  background-color: #2f7d58;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 14px 14px 4px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  max-width: 85%;
+}
+
+.queueNote {
+  font-size: 0.7rem;
+  color: #7d6428;
+  background-color: #fbf3dd;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.composer {
+  border-top: 1px solid #ebe8de;
+  padding: 10px 14px 8px;
+  background-color: #ffffff;
+}
+
+.composerRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.voiceBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #2f855a;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 11px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.textInput {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #d9d5c8;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  outline: none;
+}
+
+.sendBtn {
+  background-color: #2f855a;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.footerDisclaimer {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #5b635e;
+}
+
+.bottomNav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid #e7e4da;
+  background-color: #ffffff;
+  padding: 8px 6px 10px;
+}
+
+.navBtn {
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #4f5953;
+  cursor: pointer;
+}
+
+.navActive {
+  color: #216e49;
+}
+
+.navIcon {
+  font-size: 1.05rem;
+}
+
+.navPillActive {
+  background-color: #2f855a;
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.95rem;
+}
